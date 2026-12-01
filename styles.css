@@ -181,11 +181,12 @@ nav {
 }
 h1, h2, h3 { font-family: Georgia, "Times New Roman", serif; font-weight: 600; }
 h1 {
-  max-width: 12ch;
+  max-width: 15ch;
   margin: 0;
   font-size: clamp(3.2rem, 8vw, 6.9rem);
   line-height: .94;
   letter-spacing: -.065em;
+  overflow-wrap: normal;
 }
 .hero-intro { max-width: 41rem; margin: 1.8rem 0 0; color: var(--muted); font-size: clamp(1.05rem, 1.6vw, 1.25rem); }
 .actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: 2rem; }
@@ -251,7 +252,13 @@ footer { padding: 2.5rem 0 3.5rem; color: var(--muted); font-size: .88rem; }
   nav { align-items: flex-start; flex-direction: column; padding: 1.25rem 0; }
   .nav-links { gap: .6rem 1rem; }
   .theme-toggle { align-self: stretch; justify-content: center; }
-  h1 { font-size: clamp(3.15rem, 17vw, 5.5rem); }
+  h1 {
+    max-width: none;
+    font-size: clamp(2.35rem, 12.5vw, 4.5rem);
+    line-height: .98;
+    letter-spacing: -.06em;
+    text-wrap: balance;
+  }
   .section-head, .entries, .link-grid, .timeline { grid-template-columns: 1fr; }
   .section-head { gap: .75rem; }
   .section-head h2 { max-width: none; }
