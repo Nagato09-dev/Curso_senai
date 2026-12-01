@@ -309,6 +309,8 @@ footer { padding: 2.5rem 0 3.5rem; color: var(--muted); font-size: .88rem; }
 .final-call p:not(.section-kicker) { max-width: 40rem; margin: 0; color: rgba(255,255,255,.72); }
 .final-call .section-kicker { color: #f0c66d; }
 .final-call .button.primary { flex: 0 0 auto; border-color: #f0c66d; color: #2b2119; background: #f0c66d; }
+.final-call .button:not(.primary) { color: #fff; border-color: rgba(255,255,255,.72); background: transparent; }
+[data-theme="dark"] .final-section { background: #0f1112; color: #fff; }
 [data-theme="dark"] .stats-band, [data-theme="dark"] .stats-strip > div, [data-theme="dark"] .term-card, [data-theme="dark"] .project-card, [data-theme="dark"] .project-intro > div { background: var(--surface); }
 [data-theme="dark"] .featured-term { background: var(--soft-accent); }
 @media (max-width: 900px) {
