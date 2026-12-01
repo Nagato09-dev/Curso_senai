@@ -294,6 +294,9 @@ footer { padding: 2.5rem 0 3.5rem; color: var(--muted); font-size: .88rem; }
 .project-intro span { color: var(--muted); font-size: .78rem; line-height: 1.35; }
 .project-intro .button { align-self: center; margin: 1rem; white-space: nowrap; }
 .project-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; border: 1px solid var(--line); background: var(--line); }
+.project-groups { display: grid; gap: 2.8rem; }
+.project-group { display: grid; gap: 1rem; }
+.project-category-title { margin: 0; font: 600 clamp(1.6rem, 3vw, 2.4rem)/1 Georgia, "Times New Roman", serif; color: var(--ink); }
 .project-card { display: flex; min-height: 18rem; flex-direction: column; padding: 1.55rem; background: var(--surface); transition: background-color .2s ease, transform .2s ease; }
 .project-card:hover { background: var(--soft-accent); transform: translateY(-2px); }
 .project-card-large { grid-column: span 1; min-height: 20rem; }
