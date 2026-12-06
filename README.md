@@ -7,6 +7,7 @@
 <p align="center">
   Portfólio acadêmico de <strong>Gabriel Araújo</strong> durante o curso Técnico em Desenvolvimento de Sistemas no SENAI.
 </p>
+
 ![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/Curso_senai)
 ![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/Curso_senai)
 ![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/Curso_senai)
