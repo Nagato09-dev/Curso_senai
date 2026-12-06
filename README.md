@@ -1,5 +1,7 @@
 # Curso SENAI — Desenvolvimento de Sistemas
 
+![Banner do Curso SENAI](assets/curso-senai-profile-banner.png)
+
 <p align="center">
   <a href="https://gabrielaraujo-eng.github.io/Curso_senai/"><strong>Abrir a página principal do curso</strong></a>
 </p>
