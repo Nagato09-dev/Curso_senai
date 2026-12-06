@@ -7,6 +7,7 @@
 <p align="center">
   Portfólio acadêmico de <strong>Gabriel Araújo</strong> durante o curso Técnico em Desenvolvimento de Sistemas no SENAI.
 </p>
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/Curso_senai)
 
 Este repositório acompanha minha evolução desde os primeiros exercícios de lógica até o desenvolvimento de aplicações, páginas web, bancos de dados e projetos integradores. Aqui estão reunidos códigos, atividades, avaliações, relatórios, protótipos, materiais de aula e experimentos que mostram não apenas o resultado, mas também o processo de aprendizagem.
 
