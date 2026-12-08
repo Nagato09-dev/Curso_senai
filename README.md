@@ -1,5 +1,7 @@
 # Curso SENAI — Desenvolvimento de Sistemas
 
+![Banner do Curso SENAI](assets/curso-senai-profile-banner.png)
+
 <p align="center">
   <a href="https://gabrielaraujo-eng.github.io/Curso_senai/"><strong>Abrir a página principal do curso</strong></a>
 </p>
@@ -7,6 +9,12 @@
 <p align="center">
   Portfólio acadêmico de <strong>Gabriel Araújo</strong> durante o curso Técnico em Desenvolvimento de Sistemas no SENAI.
 </p>
+
+![Top Language](https://img.shields.io/github/languages/top/gabrielaraujo-eng/Curso_senai)
+![Languages Count](https://img.shields.io/github/languages/count/gabrielaraujo-eng/Curso_senai)
+![Code Size](https://img.shields.io/github/languages/code-size/gabrielaraujo-eng/Curso_senai)
+![Repository Size](https://img.shields.io/github/repo-size/gabrielaraujo-eng/Curso_senai)
+![Deploy Status](https://github.com/gabrielaraujo-eng/Curso_senai/actions/workflows/pages.yml/badge.svg)
 
 Este repositório acompanha minha evolução desde os primeiros exercícios de lógica até o desenvolvimento de aplicações, páginas web, bancos de dados e projetos integradores. Aqui estão reunidos códigos, atividades, avaliações, relatórios, protótipos, materiais de aula e experimentos que mostram não apenas o resultado, mas também o processo de aprendizagem.
 
