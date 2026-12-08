@@ -1,0 +1,12 @@
+[
+    {
+        "id": 1,
+        "nome": "Mouse",
+        "quantidade": 4
+    },
+    {
+        "id": 2,
+        "nome": "Teclado",
+        "quantidade": 2
+    }   
+]
