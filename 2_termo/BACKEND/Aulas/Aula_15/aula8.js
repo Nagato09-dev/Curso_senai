@@ -9,7 +9,7 @@ if (!fs.existsSync(arquivo)) {
 let produtos;
 try {
     const texto = fs.readFileSync(arquivo, "utf8");
-    const produtos = JSON.parse(texto);
+    produtos = JSON.parse(texto);
     if (!Array.isArray(produtos)) {
         throw new Error("O arquivo precisa conter um array.")
     }
@@ -19,9 +19,9 @@ try {
 }
 
 function buscarIndice(produtos, id) {
-    for (let i=0; i<produtos.length;i++) {
+    for (let i=0; i<produtos.length; i++) {
         if (produtos[i].id === id) {
-            return i
+            return i;
         }
     }
     return -1;
