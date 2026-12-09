@@ -3,7 +3,7 @@ const path = require("node:path")
 const arquivo = path.join(__dirname, "materiais.json");
 
 const texto = fs.readFileSync(arquivo, "utf8");
-const recuperados = JSON.perse(texto);
+const recuperados = JSON.parse(texto);
 console.log(recuperados[0].nome);
 console.log(`Quantidade: ${recuperados[0].quantidade}`)
 
