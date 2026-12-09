@@ -49,6 +49,8 @@ Em LIMA, HTML e CSS são usados para organizar informação e criar interfaces m
 
 Os projetos integradores aproximam todas essas habilidades: prototipação, desenvolvimento, colaboração, documentação, versões sucessivas e apresentação de uma solução como produto.
 
+Como projeto complementar, a [Roleta do Caos](https://nagato09-dev.github.io/roleta-do-caos/) reúne HTML, CSS e JavaScript em uma roleta interativa para sortear participantes, funções e desafios em sala de aula. O [repositório](https://github.com/Nagato09-dev/roleta-do-caos) registra a implementação e a publicação no GitHub Pages.
+
 **Acessos:** [Back-end](./2_termo/BACKEND/) · [Banco de dados](./2_termo/BANCO_DADOS/) · [LIMA — HTML e CSS](./2_termo/LIMA/) · [Projetos](./2_termo/PROJETOS/)
 
 ## Tecnologias e competências
