@@ -20,7 +20,6 @@ function cadastrarProduto(id, nome, quantidade) {
     const produtos = JSON.parse(texto);
     if (buscarIndice(produtos, id) !== -1) {
         console.log("ID ja cadastrado ");
-    console.log("ID ja cadastrada.");
         return;
     }
     const produto = {
