@@ -1,10 +1,3 @@
-// Crie outro programa que leia produtos.json. Liste produtos, pesquise pelo ID e calcule o total de registros,
-// unidades e valor financeiro do estoque.
-// // Utilize fs.readFileSync() e JSON.parse()
-// Mouse: 10 x R$ 89.90 = R$ 899.00
-// Teclado: 5 x R$ 150.00 = R$ 750.00
-// Total: 15 unidades | R$ 1649.00
-
 const readline = require("readline-sync");
 
 const fs = require("fs");
